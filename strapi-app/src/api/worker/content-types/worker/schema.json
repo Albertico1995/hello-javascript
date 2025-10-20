@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "workers",
+  "info": {
+    "singularName": "worker",
+    "pluralName": "workers",
+    "displayName": "Worker",
+    "description": "Empresa trabajadores"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "apellidos": {
+      "type": "string",
+      "required": true
+    },
+    "edad": {
+      "type": "integer",
+      "required": true,
+      "min": 16
+    },
+    "cargo": {
+      "type": "enumeration",
+      "enum": ["informatico", "jefe_rrhh", "otro"],
+      "required": true
+    },
+    "anios_experiencia": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    },
+    "user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user",
+      "private": true
+    }
+  }
+}
