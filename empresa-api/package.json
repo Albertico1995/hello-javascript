@@ -1,0 +1,31 @@
+{
+  "name": "empresa-api",
+  "version": "1.0.0",
+  "description": "API de gestión de empleados de empresa",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@strapi/plugin-users-permissions": "^5.28.0",
+    "@strapi/strapi": "^5.28.0",
+    "better-sqlite3": "^12.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.1",
+    "styled-components": "^6.1.19",
+    "zod": "^4.1.12"
+  },
+  "strapi": {
+    "uuid": "empresa-api"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  }
+}
