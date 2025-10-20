@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "trabajadores",
+  "info": {
+    "singularName": "trabajador",
+    "pluralName": "trabajadores",
+    "displayName": "Trabajador",
+    "description": "Empleados de la empresa"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "apellidos": {
+      "type": "string",
+      "required": true
+    },
+    "edad": {
+      "type": "integer",
+      "required": true,
+      "min": 18,
+      "max": 100
+    },
+    "cargo": {
+      "type": "enumeration",
+      "enum": [
+        "Informático",
+        "Jefe de Recursos Humanos",
+        "Trabajador"
+      ],
+      "required": true
+    },
+    "anosExperiencia": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    }
+  }
+}
